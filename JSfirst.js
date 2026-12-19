@@ -15,7 +15,7 @@ let nfts =[];
 // NFT object using the parameters passed to it for its metadata, 
 // and store it in the variable above.
 function mintNFT (name, owner, description) {
-    const nft ={
+    const nft ={ 
         name: name, 
         owner: owner,
         description: description
